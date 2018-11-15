@@ -1,0 +1,43 @@
+Customization are based on the state of the request, e.g.:
+
+* Spring Boot generation (including whether it is a milestone or GA)
+* Language
+
+# Existing Features
+
+## Code Customizations
+
+* Create a pacakge
+* Add a class to a given package (main/test)
+* Change a class-level annotation
+* Change the structure of a class (e.g. add a Kotlin top-level function vs. add a regular class function)
+
+## Build Wrapper Customizations
+
+* Contribute a different build wrapper (e.g. Gradle 3 vs. Gradle 4)
+
+## Build System Customizations
+
+* Apply a Gradle plugin / Add a Maven plugin definition
+* Add an extra dependency to the build or a plugin
+* Versions management: Maven defines version as `sample-project.version` while Gradle uses `sampleProjectVersion`
+* Properties block (i.e. add build specific properties in one block, then all versions if any)
+* Dependencies block (structure dependencies in logical groups, e.g. compile-scoped first, test-scoped last)
+* Annotation processor "writers" (There are several ways to configure them and perhaps we want to keep some flexibilty until all IDEs catch up with the new way)
+* Change the source and test directories location
+* Add a simple configuration element (`<configuration>`)
+* Add a nested configuration element (map-based) (<`configuration>`)
+* Modify a simple element or an item of a nested element (`<configuration>`)
+* Add a repository
+* Add a plugin/build repository
+* Add a version to a dependency or plugin or not (e.g. kotlin support provides dependency management)
+* Change the way the Gradle build is structured (e.g. `implementation` vs. `compile`)
+* Define the GAV of the parent pom
+
+
+# Potential New Features
+
+* Whether or not a parent pom should be defined
+* Contribute a custom Gradle scope (`developmentOnly`)
+* Generate a Markdown document with ordered sections and sub-sections
+* Allow contributions to `.gitignore`
